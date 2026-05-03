@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply min-h-screen bg-cream font-inter text-ink antialiased;
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 0, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(255, 107, 0, 0);
+  }
+}
+
+.logo-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+@keyframes dot-pulse {
+  0%,
+  80%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.dot-pulse-1 {
+  animation: dot-pulse 1.2s ease-in-out infinite;
+  animation-delay: 0ms;
+}
+.dot-pulse-2 {
+  animation: dot-pulse 1.2s ease-in-out infinite;
+  animation-delay: 150ms;
+}
+.dot-pulse-3 {
+  animation: dot-pulse 1.2s ease-in-out infinite;
+  animation-delay: 300ms;
+}
+
+@keyframes spring-pop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.spring-pop {
+  animation: spring-pop 200ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.msg-enter {
+  animation: msg-in 200ms ease-out both;
+}
+
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.sheet-enter {
+  animation: sheet-up 350ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+@keyframes onboard-in {
+  from {
+    opacity: 0.85;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.onboard-slide-enter {
+  animation: onboard-in 300ms ease-out both;
+}
