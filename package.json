@@ -1,0 +1,39 @@
+{
+  "name": "noah-ai",
+  "version": "1.0.0",
+  "description": "Noah AI prototype in React and Tailwind CSS",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rondpunt/Bmw.git"
+  },
+  "keywords": [
+    "react",
+    "tailwind",
+    "noah-ai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rondpunt/Bmw/issues"
+  },
+  "homepage": "https://github.com/rondpunt/Bmw#readme",
+  "dependencies": {
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.14.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "@vitejs/plugin-react": "^6.0.1",
+    "tailwindcss": "^4.2.4",
+    "vite": "^8.0.10"
+  }
+}
